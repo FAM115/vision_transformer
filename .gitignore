@@ -124,6 +124,7 @@ cython_debug/
 
 # PyCharm
 .idea/
+.idea
 misc.xml
 modules.xml
 profiles_settings.xml
