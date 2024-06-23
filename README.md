@@ -20,7 +20,7 @@ Key Components
 - **Interpretability**: The attention mechanism provides insights into which parts of the image are most relevant for making predictions.
 
 ## Applications
-- **Image Classification****: ViTs excel in tasks requiring fine-grained classification across diverse datasets.
+- **Image Classification**: ViTs excel in tasks requiring fine-grained classification across diverse datasets.
 
 - **Object Detection and Segmentation**: They have shown promising results in detecting and segmenting objects within images.
 
