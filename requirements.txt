@@ -3,3 +3,5 @@ torchvision
 torchinfo
 tqdm
 matplotlib
+requests
+numpy==1.26.4
